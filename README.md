@@ -6,3 +6,4 @@
 * [常用命令](documents/常用命令.md)
 ## AIGC相关
 * [BLEU和Rouge简介](documents/BLEU和ROUGE简介.md)
+* [文本相似度](documents/文本相似度.md)
